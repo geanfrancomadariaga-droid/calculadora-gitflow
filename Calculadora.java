@@ -1,0 +1,13 @@
+public class Calculadora {
+    public static void main(String[] args) {
+        System.out.println("=== Calculadora ===");
+        System.out.println("Operaciones disponibles: division");
+    }
+
+    public static double dividir(double a, double b) {
+        if (b == 0) {
+            throw new IllegalArgumentException("No se puede dividir entre cero");
+        }
+        return a / b;
+    }
+}
