@@ -1,7 +1,7 @@
 public class Calculadora {
     public static void main(String[] args) {
         System.out.println("=== Calculadora ===");
-        System.out.println("Operaciones disponibles: division, resta");
+        System.out.println("Operaciones disponibles: division, resta, suma");
     }
 
     public static double dividir(double a, double b) {
@@ -13,5 +13,9 @@ public class Calculadora {
 
     public static int restar(int a, int b) {
         return a - b;
+    }
+
+    public static int sumar(int a, int b) {
+        return a + b;
     }
 }
