@@ -1,7 +1,7 @@
 public class Calculadora {
     public static void main(String[] args) {
         System.out.println("=== Calculadora ===");
-        System.out.println("Operaciones disponibles: division");
+        System.out.println("Operaciones disponibles: division, resta");
     }
 
     public static double dividir(double a, double b) {
@@ -9,5 +9,9 @@ public class Calculadora {
             throw new IllegalArgumentException("No se puede dividir entre cero");
         }
         return a / b;
+    }
+
+    public static int restar(int a, int b) {
+        return a - b;
     }
 }
